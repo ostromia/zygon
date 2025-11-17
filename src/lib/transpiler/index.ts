@@ -5,8 +5,8 @@ import validator from "$lib/transpiler/validator";
 const pastPaperPseudocode = `// 2020 Sample assessment materials J277/02
 
 // Question 2(a)
-num1 = input("enter first number")
-num2 = input("enter second number")
+num1 = int(input("enter first number"))
+num2 = int(input("enter second number"))
 if num1 > num2 then
   print(num1)
 else
@@ -15,14 +15,14 @@ endif
 
 // Question 2(b)
 do
-  number = input()
+  number = int(input())
   print(number * 2)
 until number < 0
 
 // Question 7
 radius = 0
 area = 0.0
-radius = input("Enter radius")
+radius = float(input("Enter radius"))
 if radius < 1 OR radius > 30 then
   print("Sorry, that radius is invalid")
 else
@@ -31,21 +31,10 @@ else
 endif
 
 // Question 8(b)(i)
-mins = input("Enter minutes played: ")
+mins = int(input("Enter minutes played: "))
 if mins < 0 or mins > 300 then
   print ("Invalid input")
 endif
-
-// Question 8(c)
-print (minsPlayed[0,4])
-
-// Question 8(d)
-// e.g.
-total = 0
-for x = 0 to 4
-  total = total + hoursplayed[2, x]
-next x
-console.writeline(total)
 
 // Question 8(e)
 x = 15
@@ -70,17 +59,17 @@ while(valid == false)
 endwhile
 
 // Question 8(g)(ii)
-hours = input("Please enter number of hours played")
-minutes = input("Please enter number of minutes played")
-finalTotal = totalMins(hours, minutes)
-print (finalTotal)
 function totalMins(hours, minutes)
   total = (hours * 60) + mins
   return total
 endfunction
+hours = int(input("Please enter number of hours played"))
+minutes = int(input("Please enter number of minutes played"))
+finalTotal = totalMins(hours, minutes)
+print (finalTotal)
 
 // Question 8(g)(iii)
-minutes = input("Enter minutes played")
+minutes = int(input("Enter minutes played"))
 if minutes > 120
   print "You played games for too long!"
 else

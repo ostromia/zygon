@@ -41,7 +41,9 @@ const operators_keywords: [string, string][] = [
     ["NOT", "not"],
     ["^", "**"],
     ["MOD", "%"],
-    ["DIV", "//"]
+    ["DIV", "//"],
+    ["true", "True"],
+    ["false", "False"]
 ];
 
 function Operators(line: string): string {
