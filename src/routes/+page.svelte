@@ -172,8 +172,13 @@
         userstate.activeRightTab = "pythonConsole";
     }
 
+    function __input(__prompt: string) {
+        return prompt(__prompt);
+    }
+
     onMount(async () => {
         pyodide = await loadPyodide();
+        pyodide.globals.set("input", __input);
         await pyodide.runPythonAsync(`import io\nimport sys\nsys.stdout = io.StringIO()`);
     });
 </script>
